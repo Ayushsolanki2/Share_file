@@ -1,0 +1,15 @@
+{
+  "name": "MVP_Hiring",
+  "version": "1.0.0",
+  "description": "AI Resume Shortlisting Portal",
+  "main": "backend/src/server.js",
+  "scripts": {
+    "dev": "npm run --prefix backend dev",
+    "start": "npm run --prefix backend start",
+    "test": "echo \"No tests configured yet\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}
